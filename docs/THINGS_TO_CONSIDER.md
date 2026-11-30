@@ -357,6 +357,8 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 
 ## 8. Broker protection, event delivery, and virtual-ledger reconciliation
 
+**Current review (2026-11-30):** Nov 30 direct PAPER: 2 CCC at $7.65 average, zero open orders; DB 25 fills, 4 unapplied. Urgent unchanged; isolated idempotent replay and protective-order lifecycle tests, no order changes.
+
 **Status:** Urgent fix recommended — approval required  
 **Added:** 2026-10-23  
 **Last reviewed:** 2026-11-03
@@ -420,6 +422,8 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 **2026-11-03 evidence:** `shared-paper-v1` remains **preview / paper-only / execution disabled**. Projected research observations **94,338** (+4,251 vs Nov 2), counterfactuals **569** (+31): 217 stop-before-1R, 76 stop-after-1R, 115 two-R-before-stop, 161 other/pending/ambiguous. **Zero strategy-revalidated observations and zero broker-authorized proposals.** Volume and counterfactuals are not fills/profit. **Recommendation unchanged:** independent capital-isolation/revalidation acceptance before activation.
 
 ## 10. Market-regime and leveraged-instrument event studies
+
+**Current review (2026-11-30):** Nov 30: crypto since Nov 20 37/110 reached 2R, 64 early stops, 9 later stops; 33.64% attainment, near simplified gross break-even. Stocks 15/71 classified reached 2R, 21 unclassified. High-priority fee-adjusted, version-specific and overlap-aware validation. Scanner NBIS score 83 spread 12.96%, SMMT 85 spread 3.60%; recurring liquidity qualification concern, not proof of execution bypass. CoinDesk Nov 30 BTC rebound and MSCI rebalance research context only: https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price . Preserve all gates.
 
 **Status:** Evaluate / historical handoff audit  
 **Added:** 2026-10-23  
