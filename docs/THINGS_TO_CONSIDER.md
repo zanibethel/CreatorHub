@@ -357,7 +357,7 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 
 ## 8. Broker protection, event delivery, and virtual-ledger reconciliation
 
-**Current review (2026-12-01):** Dec 1 direct PAPER: 2 CCC at $7.65 average, zero open orders; DB 25 fills, 4 unapplied. Urgent unchanged; isolated idempotent replay and protective-order lifecycle tests, no order changes.
+**Current review (2026-12-02):** Dec 2 direct PAPER: 2 CCC at $7.65 average, zero open orders; DB 25 fills, 4 unapplied (BTC/USD sell Oct 12; CIFR buy and two sells Oct 13). Urgent unchanged; isolated idempotent replay and protective-order lifecycle tests, no order changes.
 
 **Status:** Urgent fix recommended — approval required  
 **Added:** 2026-10-23  
@@ -423,7 +423,7 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 
 ## 10. Market-regime and leveraged-instrument event studies
 
-**Current review (2026-12-01):** Dec 1: crypto since Nov 20 40/117 classified reached 2R, 68 early stops, 9 later stops, 3 unclassified; 34.19% attainment, near simplified gross break-even. Stocks 21/67 classified reached 2R, 27 unclassified. Only stored eligible prospect TSLG score 91 spread 0.176%, last scanned Nov 30 20:55 UTC; stale for current entry, historical liquidity concern remains. CoinDesk Dec 1 BTC rebound above $61K after $57.8K low: https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day . Fee-adjusted, overlap-aware validation; preserve all gates.
+**Current review (2026-12-02):** Dec 2: crypto since Nov 20 42/126 classified reached 2R (33.33%), 68 early stops, 16 later stops, 4 unclassified; both versions 21/63, assess overlap. Stocks 30/93 classified reached 2R, 35 unclassified. Scanner v3 at 14:40 UTC: NVD 84/0.219%, SOXS 82/0.045%, RKT 82/0.063%; inverse allocation remains zero. News table empty. CoinDesk Dec 2 reports BTC near $60K and US 10-year yield above 5% (https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize). Fee-adjusted, overlap-aware validation; preserve all gates.
 
 **Status:** Evaluate / historical handoff audit  
 **Added:** 2026-10-23  
