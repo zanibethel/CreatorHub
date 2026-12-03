@@ -357,7 +357,7 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 
 ## 8. Broker protection, event delivery, and virtual-ledger reconciliation
 
-**Current review (2026-12-02):** Dec 2 direct PAPER: 2 CCC at $7.65 average, zero open orders; DB 25 fills, 4 unapplied (BTC/USD sell Oct 12; CIFR buy and two sells Oct 13). Urgent unchanged; isolated idempotent replay and protective-order lifecycle tests, no order changes.
+**Current review (2026-12-03):** Dec 3 direct PAPER: 2 CCC at $7.65 average, zero open orders; DB 25 fills, four unapplied (BTC/USD sell Oct 12; CIFR buy and two sells Oct 13). Urgent unchanged; isolated idempotent replay and protective-order lifecycle tests, no order changes.
 
 **Status:** Urgent fix recommended — approval required  
 **Added:** 2026-10-23  
@@ -423,7 +423,7 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 
 ## 10. Market-regime and leveraged-instrument event studies
 
-**Current review (2026-12-02):** Dec 2: crypto since Nov 20 42/126 classified reached 2R (33.33%), 68 early stops, 16 later stops, 4 unclassified; both versions 21/63, assess overlap. Stocks 30/93 classified reached 2R, 35 unclassified. Scanner v3 at 14:40 UTC: NVD 84/0.219%, SOXS 82/0.045%, RKT 82/0.063%; inverse allocation remains zero. News table empty. CoinDesk Dec 2 reports BTC near $60K and US 10-year yield above 5% (https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize). Fee-adjusted, overlap-aware validation; preserve all gates.
+**Current review (2026-12-03):** Dec 3: crypto since Nov 20 44/139 classified reached 2R (31.65%), 76 early stops, 19 later stops, one unclassified; versions 22/69 and 22/70, assess overlap. Stocks 35/113 classified reached 2R, 39 unclassified. 12 stored eligible prospects, 11 scanned Dec 3 15:05 UTC; quantum cluster IONQ/RGTI/QBTS/QUBT/INFQ, CRWD, SNDK spread 2.051%, CRML prior session. News table empty. CoinDesk Dec 3 reports BTC below $58K and encryption-related sector rotation (https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead); underlying cryptographic claim not independently verified. Treat correlated candidates as research, preserve gates; fee-adjusted and overlap-aware validation.
 
 **Status:** Evaluate / historical handoff audit  
 **Added:** 2026-10-23  
