@@ -44,7 +44,7 @@ Living backlog of external findings, possible upgrades, trading-research observa
 
 These are **not approved implementation tasks**. Re-validate every item against current code, current data, and current market/provider conditions before implementation. New market/news signals may inform research but must not directly bypass trading risk gates.
 
-Last reviewed: 2026-11-25
+Last reviewed: 2026-12-04
 
 
 ## November 19, 2026 — Broker integrity and Fed/AI market stress (existing considerations)
@@ -357,6 +357,8 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 
 ## 8. Broker protection, event delivery, and virtual-ledger reconciliation
 
+**Current intelligence review:** 2026-12-04 — Urgent / unchanged. Alpaca PAPER: 2 CCC shares, $7.65 average, zero open orders. DB 21/25 fills applied; BTC sell Oct 12 and CIFR buy/two sells Oct 13 unapplied; stream stale since Oct 12. Isolated idempotent replay and protective-order lifecycle tests recommended; no broker actions.
+
 **Current review (2026-12-03):** Dec 3 direct PAPER: 2 CCC at $7.65 average, zero open orders; DB 25 fills, four unapplied (BTC/USD sell Oct 12; CIFR buy and two sells Oct 13). Urgent unchanged; isolated idempotent replay and protective-order lifecycle tests, no order changes.
 
 **Status:** Urgent fix recommended — approval required  
@@ -422,6 +424,9 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 **2026-11-03 evidence:** `shared-paper-v1` remains **preview / paper-only / execution disabled**. Projected research observations **94,338** (+4,251 vs Nov 2), counterfactuals **569** (+31): 217 stop-before-1R, 76 stop-after-1R, 115 two-R-before-stop, 161 other/pending/ambiguous. **Zero strategy-revalidated observations and zero broker-authorized proposals.** Volume and counterfactuals are not fills/profit. **Recommendation unchanged:** independent capital-isolation/revalidation acceptance before activation.
 
 ## 10. Market-regime and leveraged-instrument event studies
+
+**Current intelligence review:** 2026-12-04 — Evaluate. 633031 prospect observations, 7091 prospects, zero review eligible, 1291 counterfactuals, 338 historical research runs, zero news signals. Since Nov 20 crypto 45/150 classified 2R (30%; 77 early stops, 27 later stops, 1 never triggered); stock 43 2R, 42 early stops, 42 unclassified. Recorded P/L -## 10. Market-regime and leveraged-instrument event studies
+.25 across seven closed trades, unreconciled. Compare timestamped overlapping signals, actual fees and stress regimes; no promotion or gate changes. Dec 4 CoinDesk reports BTC near $51K and strong dollar: https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data .
 
 **Current review (2026-12-03):** Dec 3: crypto since Nov 20 44/139 classified reached 2R (31.65%), 76 early stops, 19 later stops, one unclassified; versions 22/69 and 22/70, assess overlap. Stocks 35/113 classified reached 2R, 39 unclassified. 12 stored eligible prospects, 11 scanned Dec 3 15:05 UTC; quantum cluster IONQ/RGTI/QBTS/QUBT/INFQ, CRWD, SNDK spread 2.051%, CRML prior session. News table empty. CoinDesk Dec 3 reports BTC below $58K and encryption-related sector rotation (https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead); underlying cryptographic claim not independently verified. Treat correlated candidates as research, preserve gates; fee-adjusted and overlap-aware validation.
 
