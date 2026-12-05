@@ -44,7 +44,7 @@ Living backlog of external findings, possible upgrades, trading-research observa
 
 These are **not approved implementation tasks**. Re-validate every item against current code, current data, and current market/provider conditions before implementation. New market/news signals may inform research but must not directly bypass trading risk gates.
 
-Last reviewed: 2026-12-04
+Last reviewed: 2026-12-05
 
 
 ## November 19, 2026 — Broker integrity and Fed/AI market stress (existing considerations)
@@ -99,9 +99,11 @@ Last reviewed: 2026-12-04
 
 ## 1. Add verified news/catalyst context to trading research
 
+**Current intelligence review:** 2026-12-05 — Ingestion unverified: zero persisted news signals Dec 5. Reuters Dec 4 reports payroll contraction and Nasdaq selloff; CoinDesk reports forced crypto selling. Preserve publication/observation times for research only; no scoring or order authority.
+
 **Status:** Implemented foundation / ingestion still unverified  
 **Added:** 2026-10-05  
-**Last reviewed:** 2026-11-03
+**Last reviewed:** 2026-12-05
 
 ### Finding
 Daily market/news intelligence can explain why a symbol or asset class is moving and can help distinguish broad-regime moves from symbol-specific catalysts.
@@ -357,13 +359,13 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 
 ## 8. Broker protection, event delivery, and virtual-ledger reconciliation
 
-**Current intelligence review:** 2026-12-04 — Urgent / unchanged. Alpaca PAPER: 2 CCC shares, $7.65 average, zero open orders. DB 21/25 fills applied; BTC sell Oct 12 and CIFR buy/two sells Oct 13 unapplied; stream stale since Oct 12. Isolated idempotent replay and protective-order lifecycle tests recommended; no broker actions.
+**Current intelligence review:** 2026-12-05 — Urgent / unchanged. Direct PAPER confirms two CCC shares at 7.65 average and no open orders; four unapplied fills and Oct 12 stale stream persist. Isolated idempotent replay and protective-order lifecycle tests recommended; no broker actions.
 
 **Current review (2026-12-03):** Dec 3 direct PAPER: 2 CCC at $7.65 average, zero open orders; DB 25 fills, four unapplied (BTC/USD sell Oct 12; CIFR buy and two sells Oct 13). Urgent unchanged; isolated idempotent replay and protective-order lifecycle tests, no order changes.
 
 **Status:** Urgent fix recommended — approval required  
 **Added:** 2026-10-23  
-**Last reviewed:** 2026-11-03
+**Last reviewed:** 2026-12-05
 
 **Evidence:** Alpaca PAPER holds 2 CCC shares at $7.65 average with no open broker orders; the database retains an intended $7.162513 stop. Four broker fills are unapplied: Spark BTC exit (Oct 12) and Pulse CIFR buy plus two sells (Oct 13). Broker stream heartbeat is Oct 12 17:55:58 UTC, although scheduled jobs continue returning HTTP 200. Spark's stale BTC ledger also blocks its one-position strategy.
 
@@ -425,14 +427,13 @@ Reference: https://developers.googleblog.com/en/introducing-embeddinggemma-2/
 
 ## 10. Market-regime and leveraged-instrument event studies
 
-**Current intelligence review:** 2026-12-04 — Evaluate. 633031 prospect observations, 7091 prospects, zero review eligible, 1291 counterfactuals, 338 historical research runs, zero news signals. Since Nov 20 crypto 45/150 classified 2R (30%; 77 early stops, 27 later stops, 1 never triggered); stock 43 2R, 42 early stops, 42 unclassified. Recorded P/L -## 10. Market-regime and leveraged-instrument event studies
-.25 across seven closed trades, unreconciled. Compare timestamped overlapping signals, actual fees and stress regimes; no promotion or gate changes. Dec 4 CoinDesk reports BTC near $51K and strong dollar: https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data .
+**Current intelligence review:** 2026-12-05 — Evaluate. Dec 5: 640412 observations, 7101 prospects, 1314 counterfactuals, 344 historical runs. Since Nov 20 crypto 46/160 classified reached 2R (28.75%; 84 early stops, 29 later stops, 1 never triggered); stocks 47 reached 2R, 45 early stops, 47 unclassified. SQQQ sole stored review-eligible prospect, prior-session timestamp; inverse allocation remains zero. Compare fee-adjusted outcomes and overlapping signals; no promotion or gate changes. Reuters Dec 4: https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/ ; CoinDesk Dec 4: https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed
 
 **Current review (2026-12-03):** Dec 3: crypto since Nov 20 44/139 classified reached 2R (31.65%), 76 early stops, 19 later stops, one unclassified; versions 22/69 and 22/70, assess overlap. Stocks 35/113 classified reached 2R, 39 unclassified. 12 stored eligible prospects, 11 scanned Dec 3 15:05 UTC; quantum cluster IONQ/RGTI/QBTS/QUBT/INFQ, CRWD, SNDK spread 2.051%, CRML prior session. News table empty. CoinDesk Dec 3 reports BTC below $58K and encryption-related sector rotation (https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead); underlying cryptographic claim not independently verified. Treat correlated candidates as research, preserve gates; fee-adjusted and overlap-aware validation.
 
 **Status:** Evaluate / historical handoff audit  
 **Added:** 2026-10-23  
-**Last reviewed:** 2026-11-03
+**Last reviewed:** 2026-12-05
 
 **Evidence:** Reuters Oct 23 reports renewed AI-sector selling, higher oil, and telecom competition concerns. T and leveraged inverse SOXS were among October 22 review-eligible prospects; both are ineligible on October 23. Solana's Alpenglow activation was confirmed October 21.
 
